@@ -1,0 +1,39 @@
+IPA365 Flashcards v1.1.0
+Tutorial production notes and credits
+
+The tutorials use isolated sample profiles. The counts, lists, activity and rewards are demonstration data. No live student records or heart contributions were used or changed. Synthetic speech generated locally with Kyutai Pocket TTS 4.0.1, English drifting (english_drifting_26-09), with the supplied Jane preset. The model and voice references are credited here under CC BY 4.0.
+https://huggingface.co/kyutai/pocket-tts-without-voice-cloning
+https://huggingface.co/kyutai/tts-voices#vctk
+https://creativecommons.org/licenses/by/4.0/
+
+Voice source • Speaker p339, sentence 023, from the CSTR VCTK Corpus by Junichi Yamagishi, Christophe Veaux and Kirsten MacDonald, University of Edinburgh. The preset uses a processed reference from Kyutai. This is a synthetic reading and does not imply endorsement.
+https://doi.org/10.7488/ds/2645
+
+All eight tutorials use Jane at temperature 0.60. The narration was generated sentence by sentence, filtered and levelled. The original IPA and word recordings are retained.
+
+Word recordings
+Erutuon, “En-us-pin spin bin.ogg”, American English, Wikimedia Commons.
+https://commons.wikimedia.org/wiki/File:En-us-pin_spin_bin.ogg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+“spin” uses 1.28–2.46 s and “pin” uses 0.13–0.958 s. IPA365 trimmed the excerpts, removed DC offset, adjusted the level, faded the edges and encoded them as MP3. The tutorials levelled and synchronised them with the example card. Keep this attribution and the applicable share-alike terms with any redistribution.
+
+Symbol recording
+Peter Isotalo, “Voiceless bilabial plosive.ogg”, Wikimedia Commons. 
+https://commons.wikimedia.org/wiki/File:Voiceless_bilabial_plosive.ogg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+The app’s MP3 recording C001 comes via the Interactive IPA Chart at https://www.ipachart.com/. Its waveform was matched to the Commons recording. The tutorials reproduce the demonstration, including its carrier vowels, with playback level adjusted and audio re-encoded for video. Retain attribution and applicable share-alike terms on redistribution.
+
+Chart and pronunciation cues
+The IPA365 chart layout is adapted from the International Phonetic Association’s chart, © International Phonetic Association, CC BY-SA 4.0.
+https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_E/IPA_charts_E.html
+https://creativecommons.org/licenses/by-sa/4.0/
+Some tips are adapted from Newcastle University’s IPA Online, by Ghada Khattab and Gerry Docherty, CC BY-NC. Corrected and additional cues by Cong Zhang.
+https://teaching.ncl.ac.uk/ipa/
+The in-app IPA typeface is Doulos SIL by SIL Global, SIL Open Font License.
+https://software.sil.org/doulos/
+
+Installation reference material
+The video shows the two tabs of IPA365’s in-app instructions with explanatory captions. Browser menus differ by version.
+Apple iPhone https://support.apple.com/en-gb/guide/iphone/iphea86e5236/ios
+Apple iPad https://support.apple.com/en-gb/guide/ipad/ipad8f1f7a29/ipados
+Google Chrome on Android https://support.google.com/chrome/answer/9658361?hl=en-GB&co=GENIE.Platform%3DAndroid

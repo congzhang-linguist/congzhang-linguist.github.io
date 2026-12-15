@@ -1,272 +1,202 @@
 ---
-layout: page
+layout: default
 permalink: /resources/ipa365-tutorial/
-title: IPA365 Flashcards tutorial
-description: A guide to studying IPA symbols with IPA365 Flashcards
+title: IPA365 Flashcards Tutorial
+description: Eight short videos, GIFs and step-by-step guides to practising with IPA365 Flashcards.
 nav: false
+version: "1.1.0"
+total: 342.067
+# Times are in seconds. Each step is [start, title, instruction].
+chapters:
+  - id: focus
+    tab: "Categories"
+    short: Focus
+    title: "Choosing what to study"
+    description: "Choose a category and see which cards are available for listening practice."
+    start: 0
+    duration: 21.433
+    steps:
+      - [1.3, "Start with All", "All includes every available category in the selected list. For the full set, choose All IPA in Study Setup."]
+      - [5.633, "Focus on a category", "Tap Consonants, Vowels or Diacritics. A fresh All IPA deck has 83 consonants, 28 vowels and 61 diacritics."]
+      - [11.5, "Return to All", "Changing category starts a new session. Cards you’ve already remembered stay out of the queue."]
+      - [14.533, "Practise by listening", "Add Sound under Features in card, then choose Sound under Prompt. Only cards with recordings appear. Diacritics is greyed out because these cards have no audio."]
+  - id: cards
+    tab: "Flashcards & chart"
+    short: Cards
+    title: "From flashcards to the IPA chart"
+    description: "Flip a card, reverse the prompt, use the tabs and explore the IPA chart."
+    start: 21.433
+    duration: 65.167
+    steps:
+      - [1.367, "Set up a flashcard", "Tap the cog to open Study Setup. Choose Flashcard, select Symbol and Label, then set the prompt you want to see first."]
+      - [9.6, "Flip and rate", "Tap the card to reveal the label. Choose Yes, Maybe or No to rate your recall."]
+      - [15.8, "Reverse the prompt", "Choose Label under Prompt and Symbol under Answer. Start studying, read “voiceless bilabial plosive” and flip the card to check for p."]
+      - [24.2, "Add tabs", "Add Sound and Examples. With three or more features, tap a tab to change the view."]
+      - [32.333, "Play the sound", "Open Sound, then tap the speaker to hear the recording."]
+      - [37.267, "Compare spin and pin", "Open E.G. for the yellow tip and turquoise word examples. Tap each speaker and listen for the puff of air in pin."]
+      - [51.433, "Explore the chart", "Open Chart and tap p to hear it and read the tip. Tap again to close it. Explore the other chart sections. Diacritics have tips only."]
+  - id: grading
+    tab: "Grading & reset"
+    short: Grading
+    title: "Grading cards and finishing a session"
+    description: "Rate three cards, clear the queue and reset the deck."
+    start: 86.6
+    duration: 37.2
+    steps:
+      - [1.333, "Flip the first card", "Tap to reveal the label. The counter shows the current position and how many cards remain."]
+      - [5.533, "Maybe", "Keep this card in the deck and move to the next one."]
+      - [9.167, "No", "Move this card to the back of the deck for another try."]
+      - [11.9, "Yes", "Mark the card as remembered. It leaves this deck and the count goes down."]
+      - [16.133, "Clear the deck", "Remember the last card to reach Queue Clear! Flashcard ratings don’t earn stars, so this session shows zero. Quiz answers earn stars."]
+      - [24.367, "Start again", "Tap Reset deck on the celebration screen to practise the cards again."]
+      - [27.233, "Reset from Study Setup", "Tap the cog, scroll down and choose Reset deck. Confirm with Yes, reset deck. Remembered cards return to this list. Other lists, lifetime stars, badges, mastery and best scores stay saved."]
+  - id: lists
+    tab: "Study lists"
+    short: Lists
+    title: "Personalise your practice"
+    description: "Create a custom list, revisit tricky cards and try Newcastle SLT exam lists."
+    start: 123.8
+    duration: 34.133
+    steps:
+      - [1.3, "Create My list", "Open Study Setup with the cog and choose My list. Search for a symbol or part of its label."]
+      - [8.22, "Choose your sounds", "Tap p, b and m. Use View selected to check the three symbols, confirm the list and start studying."]
+      - [15.6, "Revisit cards", "Try Tricky cards after three misses, or Forgotten friends for cards you haven’t practised for at least a week."]
+      - [19.433, "Try a challenge", "Pick a five-minute quiz, a weekly mystery or a daily challenge."]
+      - [23.9, "Newcastle SLT", "Newcastle SLT students can practise for Year 1 dictation, Year 2 oral or Year 2 dictation. Everyone’s welcome to try these shorter lists that exclude uncommon diacritics."]
+  - id: quiz
+    tab: "Quiz & rewards"
+    short: Quiz
+    title: "Quiz prompts, stars and rewards"
+    description: "Compare four prompts for p, then earn stars, unlock a jar and collect badges."
+    start: 157.933
+    duration: 94.967
+    steps:
+      - [1.367, "Set up a quiz", "Choose Quiz in Study Setup. Prompt is the clue you get. Answer is what you enter, either a symbol or a label."]
+      - [5.6, "Symbol → Label", "Choose Symbol as the prompt and Label as the answer. For p, type “voiceless bilabial plosive”."]
+      - [13.333, "Sound → Symbol", "Enable Sound under Features in card. Set Sound as the prompt and Symbol as the answer. Tap the speaker, then open the symbol tab to enter p."]
+      - [28.667, "E.G. → Symbol", "Enable Examples and choose E.G. as the prompt. Read the tip and the examples, then enter p in the symbol tab."]
+      - [36.3, "Label → Symbol", "Choose Label as the prompt and Symbol as the answer. Read the description, select p on the IPA keyboard and check your answer."]
+      - [48.767, "Earn stars", "A correct answer earns one star. For three-term labels, two matching terms earn half a star. This also applies to a different symbol whose label shares two terms with the target."]
+      - [64.6, "Unlock jars", "Tap the jar to explore the designs. Some need stars from one quiz and others use your lifetime total. Choose an unlocked design to use it."]
+      - [82.833, "Collect badges", "Open Badges to check your achievements. Some are hidden until you earn them."]
+  - id: progress
+    tab: "My progress"
+    short: Progress
+    title: "Track your progress and mastery"
+    description: "Read your mastery chart, save a backup and restore it in a new browser."
+    start: 252.9
+    duration: 43
+    steps:
+      - [1.367, "Open My progress", "Tap the trophy to see lifetime stars, your visit streak and your best run."]
+      - [7.533, "Read the mastery chart", "Open the mastery chart. Use the colours and symbols to find sounds to practise."]
+      - [13.267, "Build a streak", "For a given symbol, one correct quiz answer means Learning. Two in a row means Mastered and three means Secure."]
+      - [21.573, "Show or hide mastery", "Tap Hide mastery to return to the plain chart. Tap Show mastery to see your progress again."]
+      - [25.9, "Download progress", "Progress is saved in this browser. In Study Setup, scroll down and choose Download progress before you change devices or clear browser data."]
+      - [33.455, "Restore your backup", "On the new device, choose Restore progress. Select your file and check its details. Replace progress overwrites the current study record. Your hearts stay on each device."]
+  - id: install
+    tab: "Installation"
+    short: Install
+    title: "Installing IPA365 on your phone"
+    description: "Find the iPhone, iPad and Android instructions and prepare for offline practice."
+    start: 295.9
+    duration: 27.767
+    steps:
+      - [1.3, "Find the installation guide", "Open IPA365 in your browser. In the Tutorial tab, scroll to Offline Web App Setup. Choose the tab for your device."]
+      - [5.167, "iPhone or iPad", "In Safari, open Share. You may need More to find Add to Home Screen. Turn on Open as Web App if shown, then tap Add."]
+      - [15.7, "Android", "Open IPA365 in Chrome and tap the three dots. Look for Install and create shortcut, Install app or Add to Home screen, then follow the prompts. Menu wording varies."]
+      - [23.133, "Prepare for offline practice", "Open IPA365 while connected and play the recordings you plan to use. Audio is cached as you listen. Unplayed clips may need a connection."]
+  - id: hearts
+    tab: "Hearts"
+    short: Hearts
+    title: "A little love for IPA365"
+    description: "Tap the heart and check your badges."
+    start: 323.667
+    duration: 18.4
+    steps:
+      - [1.4, "Find the heart", "Scroll down on Study to find the heart below the cards."]
+      - [4.053, "Send some love", "Tap the heart as often as you like. Each tap adds one heart. Watch for the floating IPA symbols and occasional surprises."]
+      - [11.6, "Find your heart badges", "Tap the trophy and open Badges to see the heart badges you’ve earned."]
 ---
 
-<style>
-  .ipa-tutorial {
-    max-width: 860px;
-  }
-
-  .ipa-tutorial .tutorial-intro {
-    font-size: 1.05rem;
-    line-height: 1.7;
-    margin-bottom: 1.6rem;
-  }
-
-  .ipa-tutorial .tutorial-video {
-    margin: 1.5rem auto 2.5rem;
-    max-width: 430px;
-  }
-
-  .ipa-tutorial video {
-    display: block;
-    width: 100%;
-    border-radius: 0.75rem;
-    background: #111827;
-  }
-
-  .ipa-tutorial .video-note {
-    color: var(--global-text-color-light);
-    font-size: 0.9rem;
-    line-height: 1.55;
-    margin: 0.75rem 0 0;
-  }
-
-  .ipa-tutorial .chapter-list {
-    display: grid;
-    gap: 0.85rem;
-  }
-
-  .ipa-tutorial details {
-    border: 1px solid var(--global-divider-color);
-    border-radius: 0.75rem;
-    background: var(--global-card-bg-color);
-    overflow: hidden;
-  }
-
-  .ipa-tutorial summary {
-    cursor: pointer;
-    padding: 1rem 1.15rem;
-    color: var(--global-text-color);
-    font-weight: 600;
-    line-height: 1.45;
-  }
-
-  .ipa-tutorial summary:hover,
-  .ipa-tutorial summary:focus-visible {
-    color: var(--global-theme-color);
-  }
-
-  .ipa-tutorial details[open] summary {
-    border-bottom: 1px solid var(--global-divider-color);
-  }
-
-  .ipa-tutorial .chapter-content {
-    padding: 1.15rem;
-  }
-
-  .ipa-tutorial .chapter-content p {
-    line-height: 1.7;
-  }
-
-  .ipa-tutorial .chapter-gif {
-    display: block;
-    width: 100%;
-    max-width: 520px;
-    margin: 1rem auto 0;
-    border-radius: 0.6rem;
-    background: var(--global-bg-color);
-  }
-
-  .ipa-tutorial .tutorial-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: 2rem;
-  }
-
-  .ipa-tutorial .tutorial-links a {
-    border: 1px solid var(--global-divider-color);
-    border-radius: 999px;
-    padding: 0.45rem 0.9rem;
-    text-decoration: none;
-  }
-
-  .ipa-tutorial .tutorial-links a:hover {
-    border-color: var(--global-theme-color);
-    color: var(--global-theme-color);
-  }
-</style>
-
-<div class="ipa-tutorial">
-  <p class="tutorial-intro">
-    IPA365 Flashcards is an interactive tool for practising IPA symbols, their labels,
-    pronunciation and examples. The full demo below walks through the complete workflow;
-    the chapter guides then explain each feature in text, with a short silent GIF for readers
-    who want to inspect a particular action.
-  </p>
-
-  <div class="tutorial-video">
-    <video controls preload="metadata" playsinline aria-label="Full IPA365 Flashcards demonstration">
-      <source src="{{ '/assets/img/resources/IPA365-flashcard/video-00-full-demo.mp4' | relative_url }}" type="video/mp4">
-      Your browser does not support the video element.
-    </video>
-    <p class="video-note">
-      The full demonstration is silent; the instructions are provided in the written guide
-      below and in the captions embedded in the recording.
-    </p>
+{% assign media = '/assets/img/resources/IPA365-flashcard/v1.1.0/' | relative_url %}
+<link rel="stylesheet" href="{{ '/assets/css/ipa365-tutorial.css' | relative_url }}">
+<main id="ipa365-guide" data-media="{{ media }}">
+  <div class="guide-heading">
+    <h1><img src="{{ media }}icon.png" width="44" height="44" alt="">IPA365 Flashcards <span>Tutorials</span></h1>
+    <a class="watch-all" data-id="ipa365" data-length="{{ page.total }}" href="{{ media }}ipa365.mp4">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z" fill="currentColor"/></svg>
+      Watch all <small>5:42</small>
+    </a>
   </div>
+  <nav aria-label="Choose a tutorial">
+    {% for chapter in page.chapters %}
+    <a href="#{{ chapter.id }}" data-id="{{ chapter.id }}" data-length="{{ chapter.duration }}"
+       aria-label="{{ chapter.title | escape }}">
+      <img src="{{ media }}{{ chapter.id }}.png" alt="" width="32" height="43">
+      <span><span class="wide">{{ chapter.tab | escape }}</span><span class="short">{{ chapter.short }}</span></span>
+      <small></small>
+    </a>
+    {% endfor %}
+  </nav>
 
-  <div class="chapter-list">
-    <details>
-      <summary>1. Changing the category</summary>
-      <div class="chapter-content">
-        <p>
-          The Study tab opens with the full IPA deck. Use the <strong>FOCUS CATEGORY</strong>
-          controls to narrow it to <strong>ALL</strong>, <strong>CONSONANTS</strong>,
-          <strong>VOWELS</strong> or <strong>DIACRITICS</strong>. Choosing a category rebuilds
-          the deck around the sounds you want to practise; choose <strong>ALL IPA</strong>
-          whenever you want to return to the complete set.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-01-category.gif' | relative_url }}" alt="Selecting a focus category and returning to the full IPA deck">
-      </div>
-    </details>
+  <div class="guide-layout">
+    <div class="player-column">
+      <figure>
+        <div class="screen">
+          <video playsinline controls preload="metadata" src="{{ media }}focus.mp4" poster="{{ media }}focus.png" aria-label="Choosing what to study">
+            <a href="{{ media }}focus.mp4">Watch the video</a>
+          </video>
+          <img id="guide-gif" alt="" hidden>
+          <button class="play-cover" aria-label="Play tutorial" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z" fill="currentColor"/></svg>
+          </button>
+        </div>
+        <div class="tools" hidden>
+          <button id="guide-play" aria-label="Play"><svg aria-hidden="true" viewBox="0 0 24 24"><path id="guide-icon" d="M5 3l15 9-15 9z" fill="currentColor"/></svg></button>
+          <span id="guide-time">0:00</span>
+          <input type="range" min="0" step=".05" value="0" aria-label="Seek through video">
+          <span id="guide-length"></span>
+          <button id="guide-sound" aria-label="Mute"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="guide-waves" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>
+          <button id="guide-expand" aria-label="Full screen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+        </div>
+      </figure>
+    </div>
 
-    <details>
-      <summary>2. Features in Card</summary>
-      <div class="chapter-content">
-        <p>
-          Open the gear icon to open <strong>Study Setup</strong>. Under
-          <strong>Features in Card</strong>, choose which information appears on each card:
-          <strong>SYMBOL</strong>, <strong>LABEL</strong>, <strong>SOUND</strong> and
-          <strong>EXAMPLES</strong>. After choosing the features, select
-          <strong>Start Studying</strong>. In Flashcard mode, the front presents the prompt;
-          turn the card over to see the answer and use <strong>NO</strong>,
-          <strong>MAYBE</strong> or <strong>YES</strong> to grade yourself.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-02-features.gif' | relative_url }}" alt="Choosing card features, starting a study session, and turning over a flashcard">
+    <section class="guide-text" aria-label="Tutorial steps">
+      <div class="kicker">IPA365 · v{{ page.version }}</div>
+      <h2 aria-live="polite" hidden></h2>
+      <div class="media-top" hidden>
+        <div class="format" role="group" aria-label="Choose video or GIF">
+          <button id="guide-video">Video</button><button id="guide-loop">GIF</button>
+        </div>
+        <div class="guide-actions">
+          <a id="guide-save" download><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>Save MP4</span></a>
+          <a id="guide-captions" download>Captions</a>
+        </div>
       </div>
-    </details>
-
-    <details>
-      <summary>3. Changing the prompt</summary>
-      <div class="chapter-content">
-        <p>
-          The prompt determines what you must recall first. By default, the IPA
-          <strong>SYMBOL</strong> is shown as the prompt and the <strong>LABEL</strong> is the
-          answer. In <strong>Study Setup</strong>, change the <strong>Prompt</strong> row to
-          <strong>LABEL</strong> when you want to read a phonetic description and recall its
-          symbol instead. The card and its selected features stay the same; only the direction
-          of recall changes.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-03-prompt.gif' | relative_url }}" alt="Changing the flashcard prompt from an IPA symbol to its label">
+      <h3 class="jump-heading" hidden>Jump to a step</h3>
+      {% for chapter in page.chapters %}
+      <div class="steps" data-panel="{{ chapter.id }}" data-title="{{ chapter.title | escape }}">
+        <h3 class="fallback-heading" id="{{ chapter.id }}">{{ chapter.title | escape }}</h3>
+        <noscript><a href="{{ media }}{{ chapter.id }}.mp4">Watch video</a> · <a href="{{ media }}{{ chapter.id }}.gif">View GIF</a></noscript>
+        {% for step in chapter.steps %}
+        <a href="{{ media }}{{ chapter.id }}.mp4#t={{ step[0] }}" data-time="{{ step[0] }}">
+          <span class="clock"></span>
+          <span class="desc"><b>{{ step[1] | escape }}</b>{{ step[2] | escape }}</span>
+        </a>
+        {% endfor %}
       </div>
-    </details>
-
-    <details>
-      <summary>4. Tabbed cards</summary>
-      <div class="chapter-content">
-        <p>
-          When three or more features are enabled, the Flashcard becomes a tabbed card rather
-          than a single crowded view. Each feature gets its own tab: use the label tab to read
-          the name, the speaker tab to hear the sound, and the examples tab for a pronunciation
-          tip and a real word. The prompt can still be changed in <strong>Study Setup</strong>,
-          while all of the feature tabs remain available on the card.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-04-tabbed.gif' | relative_url }}" alt="Using the tabs for the symbol, label, sound, and examples on a flashcard">
+      {% endfor %}
+      <div class="steps" data-panel="ipa365" data-title="IPA365 Flashcards Tutorial" hidden>
+        {% for chapter in page.chapters %}
+        <a href="{{ media }}ipa365.mp4#t={{ chapter.start }}" data-time="{{ chapter.start }}">
+          <span class="clock"></span>
+          <span class="desc"><b>{{ chapter.title | escape }}</b>{{ chapter.description | escape }}</span>
+        </a>
+        {% endfor %}
       </div>
-    </details>
-
-    <details>
-      <summary>5. Quiz mode and full stars</summary>
-      <div class="chapter-content">
-        <p>
-          Choose <strong>Quiz</strong> in the <strong>Study Mode</strong> row when you want to
-          answer before seeing the solution. For example, set the prompt to <strong>LABEL</strong>
-          and use the IPA keyboard to enter the matching symbol. Submit the answer with
-          <strong>CHECK ANSWER</strong>. A completely correct response earns a full star in the
-          <strong>STAR JAR</strong>.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-05-quiz-star.gif' | relative_url }}" alt="Answering an IPA quiz question correctly and earning a full star">
-      </div>
-    </details>
-
-    <details>
-      <summary>6. Half stars</summary>
-      <div class="chapter-content">
-        <p>
-          Quiz answers can also earn partial credit. Many labels contain three descriptive terms,
-          such as <em>close front unrounded vowel</em>. Matching two of those terms earns half a
-          star, whether you answer with a sound that shares two terms or provide a label that is
-          missing one term. This gives useful feedback while still showing which part of the
-          description needs more practice.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-06-half-star.gif' | relative_url }}" alt="Receiving half a star for a partially correct IPA quiz answer">
-      </div>
-    </details>
-
-    <details>
-      <summary>7. Flashcard grading and the deck</summary>
-      <div class="chapter-content">
-        <p>
-          In Flashcard mode, turn the card over before grading yourself. Choose
-          <strong>YES</strong> when you knew the answer; that card leaves the deck for the
-          current session. Choose <strong>NO</strong> or <strong>MAYBE</strong> when you need to
-          see it again. The deck counter shows this progress as the remaining cards become a
-          smaller, more focused set.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-07-deck.gif' | relative_url }}" alt="Grading flashcards with No, Maybe, and Yes as the study deck changes">
-      </div>
-    </details>
-
-    <details>
-      <summary>8. Installing the app</summary>
-      <div class="chapter-content">
-        <p>
-          IPA365 works like an app and can be added to your home screen. Open the gear icon and
-          look for the install option at the top of <strong>Study Setup</strong>. If your browser
-          cannot offer a native install prompt, open the <strong>Tutorial</strong> tab for
-          device-specific instructions: on iPhone or iPad use <strong>Share</strong> and
-          <strong>Add to Home Screen</strong>; on Android use the browser menu and
-          <strong>Install app</strong>.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-08-install.gif' | relative_url }}" alt="Finding the IPA365 install instructions for a phone or tablet">
-      </div>
-    </details>
-
-    <details>
-      <summary>9. Completing a session</summary>
-      <div class="chapter-content">
-        <p>
-          Clear every card in a study session to reach the <strong>Queue Clear!</strong>
-          celebration screen. It shows the stars collected during that session, including any
-          half stars from partially correct quiz answers. Close the preview when you are ready
-          to start another session.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-09-celebration.gif' | relative_url }}" alt="The Queue Clear celebration screen showing stars collected in a study session">
-      </div>
-    </details>
-
-    <details>
-      <summary>10. Resetting progress</summary>
-      <div class="chapter-content">
-        <p>
-          Your progress is saved, so cards you have successfully learned leave the active deck.
-          To start over, open the gear icon and choose <strong>Reset Progress</strong>. This
-          restores the learned cards and brings the deck back to its starting state, ready for a
-          fresh study session.
-        </p>
-        <img class="chapter-gif" loading="lazy" src="{{ '/assets/img/resources/IPA365-flashcard/gif-10-reset.gif' | relative_url }}" alt="Resetting IPA365 progress and restoring the full study deck">
-      </div>
-    </details>
+      <p class="guide-hint" role="status"></p>
+    </section>
   </div>
-
-  <div class="tutorial-links">
-    <a href="{{ '/resources/' | relative_url }}">Back to resources</a>
-    <a href="https://congzhang365.github.io/IPA_flashcard/" target="_blank" rel="noopener">Open IPA365 Flashcards</a>
-  </div>
-</div>
+</main>
+<script defer src="{{ '/assets/js/ipa365-tutorial.js' | relative_url }}"></script>

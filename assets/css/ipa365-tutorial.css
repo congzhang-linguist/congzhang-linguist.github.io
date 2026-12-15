@@ -1,0 +1,312 @@
+/* This tutorial uses the site's default layout, with room for the player and the written steps. */
+body > .container:has(> #ipa365-guide) {
+  max-width: 1140px;
+  margin-top: 1.2rem !important;
+}
+#ipa365-guide {
+  --ink: #122239;
+  --muted: #495c71;
+  --teal: #116b69;
+  --rule: #d9e5e9;
+  --surface: #fff;
+  --soft: #eef8f8;
+  --active: #fff5f1;
+  --accent: #a3361c;
+  --clock: #e3f3f2;
+  --bright: #fc7b5d;
+  color: var(--ink);
+  font: 16px/1.45 system-ui, "Segoe UI", sans-serif;
+  margin: auto;
+  padding-bottom: 16px;
+}
+html[data-theme=dark] #ipa365-guide {
+  --ink: #f0f6fc;
+  --muted: #bfd0dc;
+  --teal: #92dcd6;
+  --rule: #40535e;
+  --surface: #222c32;
+  --soft: #26383e;
+  --active: #412d2a;
+  --accent: #ffac94;
+  --clock: #214343;
+}
+#ipa365-guide :is(div, span, p, strong) { color: inherit; }
+#ipa365-guide [hidden] { display: none !important; }
+#ipa365-guide :is(button, input, a) {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#ipa365-guide button { border: 0; background: none; padding: 0; }
+#ipa365-guide a { text-decoration: none; }
+#ipa365-guide :is(button, a, input):focus-visible {
+  outline: 3px solid #248e9c;
+  outline-offset: 2px;
+}
+#ipa365-guide svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#ipa365-guide :is(.guide-heading, h1, .guide-actions, .media-top, .tools, .format, .guide-links) {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+#ipa365-guide :is(.guide-heading, .media-top) { justify-content: space-between; }
+#ipa365-guide h1 { color: inherit; margin: 0; font-size: 21px; font-weight: 850; letter-spacing: -.8px; gap: 8px; }
+#ipa365-guide h1 span {
+  font-weight: 500;
+  color: var(--muted);
+  margin-left: 8px;
+  border-left: 1px solid var(--rule);
+  padding-left: 15px;
+  letter-spacing: -.3px;
+}
+#ipa365-guide .watch-all {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #122239;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+#ipa365-guide .watch-all:is(:hover, [aria-current=true]) { background: #116b69; }
+#ipa365-guide .watch-all small { opacity: .85; font-weight: 500; }
+#ipa365-guide nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+  margin: 15px 0 18px;
+}
+#ipa365-guide nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 10px;
+  min-height: 50px;
+  font-weight: 675;
+  font-size: 14px;
+  line-height: 1.35;
+  border: 1px solid var(--rule);
+  border-radius: 15px;
+  background: var(--surface);
+}
+#ipa365-guide nav a:hover { background: var(--soft); }
+#ipa365-guide nav a[aria-current=true] {
+  border-color: var(--bright);
+  box-shadow: inset 0 0 0 1px var(--bright);
+  background: var(--active);
+  color: var(--accent);
+}
+#ipa365-guide nav img { border-radius: 6px; box-shadow: 0 1px 4px #12223922; }
+#ipa365-guide nav small { font-variant-numeric: tabular-nums; font-size: 12px; color: var(--muted); }
+#ipa365-guide .short { display: none; }
+
+/* Reserve the same space when switching between MP4 and GIF. */
+#ipa365-guide .guide-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, min(46%, max(312px, calc((100dvh - 374px) * .75)))) minmax(0, 1fr);
+  gap: clamp(26px, 5vw, 72px);
+  align-items: start;
+  max-width: 1050px;
+  margin: auto;
+}
+#ipa365-guide .player-column { position: sticky; top: 74px; min-width: 0; }
+#ipa365-guide figure {
+  margin: 0;
+  border-radius: 21px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px #22374915, 0 3px 7px #21374e0b;
+  border: 1px solid var(--rule);
+  background: #10192c;
+  scroll-margin-block: 60px 42px;
+}
+#ipa365-guide .screen { position: relative; aspect-ratio: 3 / 4; width: 100%; }
+#ipa365-guide .screen :is(img, video) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #10192c;
+}
+#ipa365-guide video { cursor: pointer; }
+#ipa365-guide .play-cover {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  transform: translate(-50%, -50%);
+  border: 3px solid white;
+  background: #112238ee;
+  color: white;
+  border-radius: 50%;
+  height: 52px;
+  width: 52px;
+  box-shadow: 0 5px 22px #14243b28;
+}
+#ipa365-guide .play-cover svg { fill: white; stroke: white; width: 23px; height: 23px; margin-left: 3px; }
+#ipa365-guide .play-cover:hover { background: #147572; }
+#ipa365-guide .tools {
+  color: white;
+  min-height: 46px;
+  padding: 1px 7px;
+  gap: 4px;
+  background: #122239;
+  border-top: 1px solid #ffffff20;
+}
+#ipa365-guide .tools button { width: 34px; height: 40px; display: grid; place-items: center; flex-shrink: 0; }
+#ipa365-guide .tools button:hover { color: #ffb69f; }
+#ipa365-guide .tools input { min-width: 14px; width: 100%; margin: 0 4px; accent-color: var(--bright); height: 35px; }
+#ipa365-guide .tools span { font-variant-numeric: tabular-nums; font-size: 12px; flex-shrink: 0; }
+#ipa365-guide figure:fullscreen { width: 100vw; height: 100dvh; display: flex; flex-direction: column; border: 0; border-radius: 0; }
+#ipa365-guide figure:fullscreen .screen { flex: 1; min-height: 0; }
+
+/* Chapter controls and step links. */
+#ipa365-guide .guide-text { padding: 4px 0; max-width: 605px; }
+#ipa365-guide .kicker { text-transform: uppercase; font-size: 12px; color: var(--teal); letter-spacing: 1.2px; font-weight: 750; }
+#ipa365-guide h2 {
+  color: inherit;
+  font-size: clamp(27px, 2.75vw, 39px);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -1.25px;
+  margin: 10px 0 20px;
+  text-wrap: balance;
+}
+#ipa365-guide .format { border-radius: 12px; background: var(--clock); padding: 4px; gap: 2px; }
+#ipa365-guide .format button {
+  line-height: 1;
+  padding: 9px 14px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--muted);
+}
+#ipa365-guide .format button[aria-pressed=true] { background: var(--surface); color: var(--teal); box-shadow: 0 1px 3px #051f2e20; }
+#ipa365-guide .guide-actions { gap: 16px; font-weight: 650; font-size: 14px; color: var(--teal); }
+#ipa365-guide .guide-actions a { display: flex; align-items: center; gap: 5px; }
+#ipa365-guide .guide-actions svg { width: 17px; }
+#ipa365-guide :is(.guide-actions, .guide-links) a:hover { text-decoration: underline; }
+#ipa365-guide h3 { color: inherit; font-size: 16px; font-weight: 700; margin: 23px 0 6px; }
+#ipa365-guide .steps a[data-time] {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  text-align: left;
+  gap: 3px;
+  border-top: 1px solid var(--rule);
+  padding: 11px 4px 12px;
+  align-items: start;
+}
+#ipa365-guide .steps a:hover { background: var(--soft); }
+#ipa365-guide .desc { font-size: 14px; color: var(--muted); }
+#ipa365-guide .desc b { display: block; font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 2px; }
+#ipa365-guide .clock {
+  font-size: 13px;
+  border-radius: 8px;
+  padding: 4px 3px;
+  text-align: center;
+  background: var(--clock);
+  color: var(--teal);
+  width: 47px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  margin-top: 1px;
+}
+#ipa365-guide .clock:empty { visibility: hidden; }
+#ipa365-guide .fallback-heading { scroll-margin-top: 72px; }
+#ipa365-guide .steps a[aria-current=true] .clock { color: var(--accent); background: var(--active); }
+#ipa365-guide .steps a[aria-current=true] b { color: var(--accent); }
+#ipa365-guide .guide-links {
+  border-top: 1px solid var(--rule);
+  margin-top: 24px;
+  padding-top: 16px;
+  font-weight: 600;
+  font-size: 14px;
+  gap: 10px 25px;
+  flex-wrap: wrap;
+  color: var(--teal);
+}
+#ipa365-guide .guide-links a:nth-child(2) { margin-right: auto; }
+#ipa365-guide :is(.guide-note, .guide-hint) { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+#ipa365-guide .guide-hint:empty { display: none; }
+
+@media (max-width: 1090px) {
+  #ipa365-guide nav small { display: none; }
+  #ipa365-guide nav a { padding: 5px 8px; gap: 7px; font-size: 13px; }
+  #ipa365-guide nav img { width: 28px; height: auto; }
+  #ipa365-guide .media-top { gap: 4px; }
+  #ipa365-guide .format button { padding: 9px; }
+  #ipa365-guide .guide-actions { gap: 10px; font-size: 13px; }
+}
+@media (min-width: 760px) and (max-height: 785px) {
+  #ipa365-guide nav { margin: 9px 0 12px; gap: 5px; }
+  #ipa365-guide nav a { padding: 3px 8px; min-height: 38px; }
+  #ipa365-guide nav img { width: 23px; height: auto; }
+  #ipa365-guide .guide-layout { grid-template-columns: minmax(246px, min(45%, calc((100dvh - 323px) * .75))) minmax(0, 1fr); }
+  #ipa365-guide h2 { margin-bottom: 12px; font-size: 29px; }
+}
+@media (max-width: 759px) {
+  body > .container:has(> #ipa365-guide) { margin-top: .75rem !important; }
+  #ipa365-guide { max-width: 520px; }
+  #ipa365-guide .guide-heading { gap: 5px; }
+  #ipa365-guide h1 { font-size: 18px; gap: 5px; }
+  #ipa365-guide h1 img { width: 32px; height: 32px; }
+  #ipa365-guide :is(h1 span, .wide, .kicker, nav small, .watch-all small) { display: none; }
+  #ipa365-guide .short { display: inline; }
+  #ipa365-guide .watch-all { font-size: 13px; padding: 8px 10px; border-radius: 11px; gap: 4px; }
+  #ipa365-guide .watch-all svg { width: 14px; }
+  #ipa365-guide nav { gap: 5px; margin: 10px 0 13px; }
+  #ipa365-guide nav a { justify-content: center; padding: 5px 0; min-height: 39px; gap: 5px; font-size: 12px; border-radius: 10px; }
+  #ipa365-guide nav img { width: 19px; }
+  #ipa365-guide .guide-layout { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  #ipa365-guide .player-column { position: static; width: min(100%, max(214px, calc((100dvh - 392px) * .75))); margin: auto; }
+  #ipa365-guide .guide-text { display: contents; }
+  #ipa365-guide h2 { order: -3; font-size: clamp(18px, 5vw, 24px); letter-spacing: -.55px; text-align: center; margin: 2px 0 12px; }
+  #ipa365-guide .media-top { order: -2; margin: 0 3px 11px; }
+  #ipa365-guide .format button { padding: 8px 10px; }
+  #ipa365-guide figure { border-radius: 16px; }
+  #ipa365-guide .tools { gap: 0; padding: 0 5px; min-height: 42px; }
+  #ipa365-guide .tools span { font-size: 11px; }
+  #ipa365-guide .tools button { width: 32px; }
+  #ipa365-guide h3 { margin: 18px 2px 5px; }
+  #ipa365-guide .steps a[data-time] { padding: 13px 2px; }
+  #ipa365-guide .play-cover { width: 48px; height: 48px; }
+  #ipa365-guide .guide-links { margin-top: 20px; gap: 12px 18px; }
+}
+@media (max-width: 365px), (max-width: 759px) and (max-height: 750px) {
+  #ipa365-guide h1 { font-size: 16px; }
+  #ipa365-guide nav a { min-height: 35px; gap: 0; }
+  #ipa365-guide nav img { display: none; }
+  #ipa365-guide nav { gap: 4px; margin: 7px 0 9px; }
+  #ipa365-guide .player-column { width: min(100%, max(212px, calc((100dvh - 359px) * .75))); }
+  #ipa365-guide h2 { margin-bottom: 8px; }
+  #ipa365-guide .media-top { margin-bottom: 7px; }
+  #ipa365-guide .guide-actions { font-size: 12px; }
+}
+
+@media (max-width: 759px) and (max-height: 700px) {
+  body > .container:has(> #ipa365-guide) { margin-top: .3rem !important; }
+  #ipa365-guide .media-top { margin-bottom: 4px; }
+  #ipa365-guide .tools button { width: 28px; }
+  #ipa365-guide .tools input { margin: 0 2px; }
+}
+@media (min-width: 760px) and (max-height: 705px) {
+  #ipa365-guide .tools { gap: 2px; padding-inline: 4px; }
+  #ipa365-guide .tools button { width: 29px; }
+}
+@media (max-height: 510px) {
+  #ipa365-guide .player-column { position: static; }
+}

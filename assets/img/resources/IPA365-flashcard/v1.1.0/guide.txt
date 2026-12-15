@@ -1,0 +1,289 @@
+IPA365 Flashcards v1.1.0
+Tutorials and transcripts
+
+Visit https://congzhang-linguist.github.io/resources/ipa365-tutorial/ for narrated videos, GIFs and clickable steps. Times in each section are relative to the start of that tutorial.
+
+
+Choosing what to study
+——————————————————————
+Starts at 00:00 in the full video.
+
+00:01  Start with All
+All includes every available category in the selected list. For the full set, choose All IPA in Study Setup.
+
+00:05  Focus on a category
+Tap Consonants, Vowels or Diacritics. A fresh All IPA deck has 83 consonants, 28 vowels and 61 diacritics.
+
+00:11  Return to All
+Changing category starts a new session. Cards you’ve already remembered stay out of the queue.
+
+00:14  Practise by listening
+Add Sound under Features in card, then choose Sound under Prompt. Only cards with recordings appear. Diacritics is greyed out because these cards have no audio.
+
+Captions
+00:01  Start in Study. All shows every category in your current list.
+00:05  Tap Consonants, Vowels, or Diacritics. Watch the card count change.
+00:11  Tap All to bring the categories back together.
+00:14  With Sound as the prompt, only cards with audio appear.
+00:18  That’s why Diacritics is greyed out.
+
+
+From flashcards to the IPA chart
+————————————————————————————————
+Starts at 00:21 in the full video.
+
+00:01  Set up a flashcard
+Tap the cog to open Study Setup. Choose Flashcard, select Symbol and Label, then set the prompt you want to see first.
+
+00:09  Flip and rate
+Tap the card to reveal the label. Choose Yes, Maybe or No to rate your recall.
+
+00:15  Reverse the prompt
+Choose Label under Prompt and Symbol under Answer. Start studying, read “voiceless bilabial plosive” and flip the card to check for p.
+
+00:24  Add tabs
+Add Sound and Examples. With three or more features, tap a tab to change the view.
+
+00:32  Play the sound
+Open Sound, then tap the speaker to hear the recording.
+
+00:37  Compare spin and pin
+Open E.G. for the yellow tip and turquoise word examples. Tap each speaker and listen for the puff of air in pin.
+
+00:51  Explore the chart
+Tap p to hear it and read the tip. Tap again to close it. Switch between chart sections. Diacritics have tips only.
+
+Captions
+00:01  Open Study Setup and choose Flashcard.
+00:04  Start with two features, Symbol and Label.
+00:07  The prompt is what you see first.
+00:09  Tap the card to flip it over.
+00:11  Did you remember the label? Choose Yes, Maybe or No.
+00:15  Want to go the other way? Choose Label as the prompt.
+00:19  Read the description. Then flip the card to check the symbol.
+00:24  For more tabs, add Sound and Examples in Study Setup.
+00:28  Choose three or more features, and each gets its own tab.
+00:32  Open Sound. Then tap the speaker.
+00:35  [p]
+00:37  Now open Examples (E.G.).
+00:39  The yellow note gives you a tip. The turquoise note shows real words.
+00:43  Listen to the difference between spin and pin.
+00:45  spin   [spɪn]
+00:47  pin   [pʰɪn]
+00:48  Can you hear the puff of air in pin?
+00:51  Open Chart and tap the same symbol.
+00:54  [p]
+00:56  You can hear the sound and read the tip here, too.
+00:59  Tap again to close. Explore vowels, other symbols and diacritics too.
+
+
+Grading cards and finishing a session
+—————————————————————————————————————
+Starts at 01:26 in the full video.
+
+00:01  Flip the first card
+Tap to reveal the label. The counter shows the current position and how many cards remain.
+
+00:05  Maybe
+Keep this card in the deck and move to the next one.
+
+00:09  No
+Move this card to the back of the deck for another try.
+
+00:11  Yes
+Mark the card as remembered. It leaves this deck and the count goes down.
+
+00:16  Clear the deck
+Remember the last card to reach Queue Clear! Flashcard ratings don’t earn stars, so this session shows zero. Quiz answers earn stars.
+
+00:24  Start again
+Tap Reset deck on the celebration screen to practise the cards again.
+
+00:27  Reset from Study Setup
+Open the cog, scroll down and choose Reset deck, then Yes, reset deck. It brings back the remembered cards in that list. Other lists, lifetime stars, badges, best scores and mastery stay saved.
+
+Captions
+00:01  Let’s practise with three cards. Tap to reveal the label.
+00:05  Not quite sure? Maybe keeps the card in the deck.
+00:09  Choose No to move a card to the back.
+00:11  Choose Yes when you know it. Watch the number of cards go down.
+00:16  Remember the other two, and you’ve cleared your deck!
+00:19  Flashcards are for practice. You earn stars in Quiz mode.
+00:24  Tap Reset deck to practise again.
+00:27  You can also reset from Study Setup. Tap again to confirm.
+00:31  Your other lists, lifetime stars, badges and mastery stay saved.
+
+
+Personalise your practice
+—————————————————————————
+Starts at 02:03 in the full video.
+
+00:01  Create My list
+Open Study Setup with the cog and choose My list. Search for a symbol or part of its label.
+
+00:08  Choose your sounds
+Tap p, b and m. Use View selected to check the three symbols, confirm the list and start studying.
+
+00:15  Revisit cards
+Tricky cards brings back cards you’ve missed at least three times. Forgotten friends revisits cards after a week away.
+
+00:19  Try a challenge
+Pick a five-minute quiz, a weekly mystery or a daily challenge.
+
+00:23  Newcastle SLT
+Choose Year 1 dictation, Year 2 oral or Year 2 dictation. Everyone’s welcome to try these shorter lists that exclude uncommon diacritics.
+
+Captions
+00:01  Open Study Setup and tap My list.
+00:04  Search by symbol or label. Let’s find the bilabial sounds.
+00:08  Tap the symbols you want, then check your selection.
+00:12  Confirm your three cards and start studying.
+00:15  Revisit tricky cards or ones you haven’t practised for a week.
+00:19  Try a timed quiz, a weekly mystery, or a daily challenge.
+00:23  Preparing for a Newcastle SLT exam? Choose your exam list here.
+00:28  Everyone’s welcome to try these shorter lists that exclude uncommon diacritics.
+
+
+Quiz prompts, stars and rewards
+———————————————————————————————
+Starts at 02:37 in the full video.
+
+00:01  Set up a quiz
+Choose Quiz in Study Setup. Prompt is the clue you get. Answer is what you enter, either a symbol or a label.
+
+00:05  Symbol → Label
+Choose Symbol as the prompt and Label as the answer. For p, type “voiceless bilabial plosive”.
+
+00:13  Sound → Symbol
+Enable Sound under Features in card. Set Sound as the prompt and Symbol as the answer. Tap the speaker, then open the symbol tab to enter p.
+
+00:28  E.G. → Symbol
+Enable Examples and choose E.G. as the prompt. Read the tip and the examples, then enter p in the symbol tab.
+
+00:36  Label → Symbol
+Choose Label as the prompt and Symbol as the answer. Read the description, select p on the IPA keyboard and check your answer.
+
+00:48  Earn stars
+A correct answer earns one star. Two matching terms out of three earn half a star. Watch two halves combine and the water rise as you clear cards.
+
+01:04  Unlock jars
+Tap the jar to explore the designs. Some need stars from one quiz and others use your lifetime total. Choose an unlocked design to use it.
+
+01:22  Collect badges
+Open Badges to check your achievements. Some are hidden until you earn them.
+
+Captions
+00:01  Ready to test yourself? Open Study Setup and choose Quiz.
+00:05  The prompt is your clue. The answer is what you enter.
+00:09  Choose Symbol to see a symbol and type its label.
+00:13  Want to listen instead? Add Sound and Examples to your card.
+00:17  Choose Sound as the prompt, and Symbol as the answer.
+00:21  Tap the speaker and listen.
+00:23  [p]
+00:25  Open the symbol tab to enter your answer.
+00:28  For a word clue, choose E.G. as your prompt.
+00:32  Read the tip and the examples. Then enter the symbol.
+00:36  For a two-sided quiz, leave just Symbol and Label selected.
+00:40  Choose Label as the prompt. Now you’ll read a description.
+00:44  Use the built-in keyboard to enter the symbol, then check your answer.
+00:48  In Quiz mode, every correct answer earns you a star.
+00:52  Match two of the three terms to earn half a star.
+00:55  Watch the two halves join to make a whole star.
+00:58  As you clear cards, the water rises.
+01:01  Get five right in a row for a meteor shower!
+01:04  We’ve unlocked the Newcastle jar!
+01:06  Tap the jar to see all 16 designs.
+01:10  To unlock Echo, earn 25 stars in a single quiz.
+01:14  Other jars count lifetime stars.
+01:17  Newcastle takes 120.
+01:19  Pick a design, then tap the button to use it.
+01:22  Tap Badges.
+01:24  You can earn them for speed, focus and daily visits.
+01:27  Can you collect all 28?
+01:30  Nine are mystery badges.
+01:32  Back to the quiz with your new jar!
+
+
+Track your progress and mastery
+———————————————————————————————
+Starts at 04:12 in the full video.
+
+00:01  Open My progress
+Tap the trophy to see lifetime stars, your visit streak and your best run.
+
+00:07  Read the mastery chart
+Open the mastery chart. Use the colours and symbols to find sounds to practise.
+
+00:13  Build a streak
+For a given symbol, one correct quiz answer means Learning. Two in a row means Mastered and three means Secure.
+
+00:21  Show or hide mastery
+Tap Hide mastery to return to the plain chart. Tap Show mastery to see your progress again.
+
+00:25  Download progress
+Progress is saved in this browser. In Study Setup, scroll down and choose Download progress before you change devices or clear browser data.
+
+00:33  Restore your backup
+On the new device, choose Restore progress. Select your file and check its details. Replace progress overwrites the current study record. Your hearts stay on each device.
+
+Captions
+00:01  Tap the trophy to see your progress.
+00:04  Check your lifetime stars, visit streak, and best run.
+00:07  See your mastery on the IPA chart.
+00:10  Look for the symbols that need more practice.
+00:13  One correct quiz answer means you’re learning.
+00:16  Get the same symbol right twice in a row to master it.
+00:19  Three in a row makes it secure.
+00:22  Tap Show mastery whenever you want to check your progress.
+00:25  Your progress is saved in this browser.
+00:28  Download a backup before changing devices or clearing browser data.
+00:33  On the new device, choose Restore progress and select your backup.
+00:37  Check the details. Confirm only if you want to replace the current progress.
+
+
+Installing IPA365 on your phone
+———————————————————————————————
+Starts at 04:55 in the full video.
+
+00:01  Find the installation guide
+Open IPA365 in your browser. In the Tutorial tab, scroll to Offline Web App Setup. Choose the tab for your device.
+
+00:05  iPhone or iPad
+In Safari, open Share. You may need More to find Add to Home Screen. Turn on Open as Web App if shown, then tap Add.
+
+00:15  Android
+Open IPA365 in Chrome and tap the three dots. Look for Install and create shortcut, Install app or Add to Home screen, then follow the prompts. Menu wording varies.
+
+00:23  Prepare for offline practice
+Open IPA365 while connected and play the recordings you plan to use. Audio is cached as you listen. Unplayed clips may need a connection.
+
+Captions
+00:01  Open Tutorial and scroll to Offline Web App Setup.
+00:05  On iPhone or iPad, open the website in Safari.
+00:09  Tap Share, then Add to Home Screen.
+00:12  Turn on Open as Web App if shown, then tap Add.
+00:15  On Android, open the site in Chrome.
+00:18  Tap the three dots, find the install option, then confirm.
+00:23  Open the app online first. Play the sounds you’ll need offline.
+
+
+A little love for IPA365
+————————————————————————
+Starts at 05:23 in the full video.
+
+00:01  Find the heart
+Scroll down on Study to find the heart below the cards.
+
+00:04  Send some love
+Tap the heart as often as you like. Each tap adds one heart. Watch for the floating IPA symbols and occasional surprises.
+
+00:11  Find your heart badges
+Tap the trophy and open Badges to see the heart badges you’ve earned.
+
+Captions
+00:01  Enjoying IPA365?
+00:04  Tap the heart to show your appreciation.
+00:06  Every tap counts.
+00:08  Look out for occasional surprises!
+00:11  You can even earn heart badges.
+00:14  Thank you for supporting IPA365!
