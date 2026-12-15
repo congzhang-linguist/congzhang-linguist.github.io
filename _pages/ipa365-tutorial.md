@@ -120,20 +120,25 @@ chapters:
 
 {% assign media = '/assets/img/resources/IPA365-flashcard/v1.1.0/' | relative_url %}
 <link rel="stylesheet" href="{{ '/assets/css/ipa365-tutorial.css' | relative_url }}">
-<main id="ipa365-guide" data-media="{{ media }}">
+<main id="ipa365-guide" data-media="{{ media }}" lang="en">
   <div class="guide-heading">
-    <h1><img src="{{ media }}icon.png" width="44" height="44" alt="">IPA365 Flashcards <span>Tutorials</span></h1>
+    <h1><img src="{{ media }}icon.png" width="44" height="44" alt="">IPA365 Flashcards <span data-zh="教程">Tutorials</span></h1>
+    <div class="format guide-language" role="group" aria-label="Tutorial language" data-zh-label="教程语言" hidden>
+      <button type="button" lang="en" aria-pressed="true">English</button>
+      <button type="button" lang="zh-Hans" aria-pressed="false">中文</button>
+    </div>
     <a class="watch-all" data-id="ipa365" data-length="{{ page.total }}" href="{{ media }}ipa365.mp4">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z" fill="currentColor"/></svg>
-      Watch all <small>5:42</small>
+      <span data-zh="播放全部">Watch all</span> <small>5:42</small>
     </a>
   </div>
-  <nav aria-label="Choose a tutorial">
+  <nav aria-label="Choose a tutorial" data-zh-label="选择教程">
     {% for chapter in page.chapters %}
+    {% assign zh = site.data.ipa365_zh[chapter.id] %}
     <a href="#{{ chapter.id }}" data-id="{{ chapter.id }}" data-length="{{ chapter.duration }}"
-       aria-label="{{ chapter.title | escape }}">
+       aria-label="{{ chapter.title | escape }}" data-zh-label="{{ zh.title | escape }}">
       <img src="{{ media }}{{ chapter.id }}.png" alt="" width="32" height="43">
-      <span><span class="wide">{{ chapter.tab | escape }}</span><span class="short">{{ chapter.short }}</span></span>
+      <span><span class="wide" data-zh="{{ zh.tab | escape }}">{{ chapter.tab | escape }}</span><span class="short" data-zh="{{ zh.short | escape }}">{{ chapter.short }}</span></span>
       <small></small>
     </a>
     {% endfor %}
@@ -144,17 +149,17 @@ chapters:
       <figure>
         <div class="screen">
           <video playsinline controls preload="metadata" src="{{ media }}focus.mp4" poster="{{ media }}focus.png" aria-label="Choosing what to study">
-            <a href="{{ media }}focus.mp4">Watch the video</a>
+            <a href="{{ media }}focus.mp4" data-zh="观看视频">Watch the video</a>
           </video>
           <img id="guide-gif" alt="" hidden>
-          <button class="play-cover" aria-label="Play tutorial" hidden>
+          <button class="play-cover" aria-label="Play tutorial" data-zh-label="播放教程" hidden>
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z" fill="currentColor"/></svg>
           </button>
         </div>
         <div class="tools" hidden>
           <button id="guide-play" aria-label="Play"><svg aria-hidden="true" viewBox="0 0 24 24"><path id="guide-icon" d="M5 3l15 9-15 9z" fill="currentColor"/></svg></button>
           <span id="guide-time">0:00</span>
-          <input type="range" min="0" step=".05" value="0" aria-label="Seek through video">
+          <input type="range" min="0" step=".05" value="0" aria-label="Seek through video" data-zh-label="调整播放进度">
           <span id="guide-length"></span>
           <button id="guide-sound" aria-label="Mute"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="guide-waves" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>
           <button id="guide-expand" aria-label="Full screen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
@@ -162,41 +167,46 @@ chapters:
       </figure>
     </div>
 
-    <section class="guide-text" aria-label="Tutorial steps">
+    <section class="guide-text" aria-label="Tutorial steps" data-zh-label="教程步骤">
       <div class="kicker">IPA365 · v{{ page.version }}</div>
       <h2 aria-live="polite" hidden></h2>
       <div class="media-top" hidden>
-        <div class="format" role="group" aria-label="Choose video or GIF">
-          <button id="guide-video">Video</button><button id="guide-loop">GIF</button>
+        <div class="format" role="group" aria-label="Choose video or GIF" data-zh-label="选择视频或 GIF 动图">
+          <button id="guide-video" data-zh="视频">Video</button><button id="guide-loop">GIF</button>
         </div>
         <div class="guide-actions">
           <a id="guide-save" download><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>Save MP4</span></a>
-          <a id="guide-captions" download>Captions</a>
+          <a id="guide-captions-zh" download hreflang="zh-Hans" hidden>中文字幕</a>
+          <a id="guide-captions" download hreflang="en" data-zh="英文字幕">Captions</a>
         </div>
       </div>
       <h3 class="jump-heading" hidden>Jump to a step</h3>
       {% for chapter in page.chapters %}
-      <div class="steps" data-panel="{{ chapter.id }}" data-title="{{ chapter.title | escape }}">
+      {% assign zh = site.data.ipa365_zh[chapter.id] %}
+      <div class="steps" data-panel="{{ chapter.id }}" data-title="{{ chapter.title | escape }}" data-zh-title="{{ zh.title | escape }}">
         <h3 class="fallback-heading" id="{{ chapter.id }}">{{ chapter.title | escape }}</h3>
         <noscript><a href="{{ media }}{{ chapter.id }}.mp4">Watch video</a> · <a href="{{ media }}{{ chapter.id }}.gif">View GIF</a></noscript>
         {% for step in chapter.steps %}
+        {% assign zh_step = zh.steps[forloop.index0] %}
         <a href="{{ media }}{{ chapter.id }}.mp4#t={{ step[0] }}" data-time="{{ step[0] }}">
           <span class="clock"></span>
-          <span class="desc"><b>{{ step[1] | escape }}</b>{{ step[2] | escape }}</span>
+          <span class="desc"><b data-zh="{{ zh_step[0] | escape }}">{{ step[1] | escape }}</b><span data-zh="{{ zh_step[1] | escape }}">{{ step[2] | escape }}</span></span>
         </a>
         {% endfor %}
       </div>
       {% endfor %}
-      <div class="steps" data-panel="ipa365" data-title="IPA365 Flashcards Tutorial" hidden>
+      <div class="steps" data-panel="ipa365" data-title="{{ page.title | escape }}" data-zh-title="IPA365 Flashcards 教程" hidden>
         {% for chapter in page.chapters %}
+        {% assign zh = site.data.ipa365_zh[chapter.id] %}
         <a href="{{ media }}ipa365.mp4#t={{ chapter.start }}" data-time="{{ chapter.start }}">
           <span class="clock"></span>
-          <span class="desc"><b>{{ chapter.title | escape }}</b>{{ chapter.description | escape }}</span>
+          <span class="desc"><b data-zh="{{ zh.title | escape }}">{{ chapter.title | escape }}</b><span data-zh="{{ zh.description | escape }}">{{ chapter.description | escape }}</span></span>
         </a>
         {% endfor %}
       </div>
       <p class="guide-hint" role="status"></p>
     </section>
   </div>
+  <small class="guide-note" lang="zh-Hans" hidden>本页中文内容及中文字幕由 AI 翻译。</small>
 </main>
 <script defer src="{{ '/assets/js/ipa365-tutorial.js' | relative_url }}"></script>
