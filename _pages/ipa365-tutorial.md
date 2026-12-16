@@ -119,7 +119,7 @@ chapters:
 ---
 
 {% assign media = '/assets/img/resources/IPA365-flashcard/v1.1.0/' | relative_url %}
-<link rel="stylesheet" href="{{ '/assets/css/ipa365-tutorial.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/ipa365-tutorial.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <main id="ipa365-guide" data-media="{{ media }}" lang="en">
   <div class="guide-heading">
     <h1><img src="{{ media }}icon.png" width="44" height="44" alt="">IPA365 Flashcards <span data-zh="教程">Tutorials</span></h1>
@@ -127,9 +127,9 @@ chapters:
       <button type="button" lang="en" aria-pressed="true">English</button>
       <button type="button" lang="zh-Hans" aria-pressed="false">中文</button>
     </div>
-    <a class="watch-all" data-id="ipa365" data-length="{{ page.total }}" href="{{ media }}ipa365.mp4">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z" fill="currentColor"/></svg>
-      <span data-zh="播放全部">Watch all</span> <small>5:42</small>
+    <a class="open-app" href="https://congzhang365.github.io/IPA_flashcard/" target="_blank" rel="noopener">
+      <span data-zh="打开应用">Open app</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg>
     </a>
   </div>
   <nav aria-label="Choose a tutorial" data-zh-label="选择教程">
@@ -168,7 +168,13 @@ chapters:
     </div>
 
     <section class="guide-text" aria-label="Tutorial steps" data-zh-label="教程步骤">
-      <div class="kicker">IPA365 · v{{ page.version }}</div>
+      <div class="version-row">
+        <span class="kicker">IPA365 · v{{ page.version }}</span>
+        <a class="watch-all" data-id="ipa365" data-length="{{ page.total }}" href="{{ media }}ipa365.mp4">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z" fill="currentColor"/></svg>
+          <span data-zh="播放全部">Watch all</span> <small>5:42</small>
+        </a>
+      </div>
       <h2 aria-live="polite" hidden></h2>
       <div class="media-top" hidden>
         <div class="format" role="group" aria-label="Choose video or GIF" data-zh-label="选择视频或 GIF 动图">

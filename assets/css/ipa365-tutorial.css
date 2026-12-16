@@ -68,7 +68,7 @@ html[data-theme=dark] #ipa365-guide {
   padding-left: 15px;
   letter-spacing: -.3px;
 }
-#ipa365-guide .watch-all {
+#ipa365-guide :is(.watch-all, .open-app) {
   display: flex;
   align-items: center;
   gap: 7px;
@@ -80,6 +80,17 @@ html[data-theme=dark] #ipa365-guide {
   font-weight: 650;
   white-space: nowrap;
 }
+#ipa365-guide .open-app {
+  background: #ffdbd2;
+  color: #812c18;
+  font-weight: 750;
+  box-shadow: 0 2px 0 #f5a28f;
+}
+#ipa365-guide .open-app:hover { background: #ffc7b9; }
+#ipa365-guide .open-app:active { transform: translateY(2px); box-shadow: none; }
+#ipa365-guide .version-row { display: flex; align-items: center; gap: 14px; }
+#ipa365-guide .watch-all { padding: 6px 10px; border-radius: 9px; font-size: 12px; gap: 5px; }
+#ipa365-guide .watch-all svg { width: 14px; height: 14px; }
 #ipa365-guide .watch-all:is(:hover, [aria-current=true]) { background: #116b69; }
 #ipa365-guide .watch-all small { opacity: .85; font-weight: 500; }
 #ipa365-guide nav {
@@ -200,9 +211,9 @@ html[data-theme=dark] #ipa365-guide {
 #ipa365-guide .guide-note { display: block; text-align: center; }
 #ipa365-guide[lang="zh-Hans"] h2 { line-height: 1.3; letter-spacing: normal; }
 #ipa365-guide[lang="zh-Hans"] .desc { line-height: 1.7; }
-#ipa365-guide .guide-actions { gap: 16px; font-weight: 650; font-size: 14px; color: var(--teal); }
+#ipa365-guide .guide-actions { margin-left: auto; gap: 16px; font-weight: 650; font-size: 14px; color: var(--teal); }
 #ipa365-guide .guide-actions a { display: flex; align-items: center; gap: 5px; }
-#ipa365-guide .media-top { flex-wrap: wrap; }
+#ipa365-guide .media-top { flex-wrap: wrap; justify-content: flex-start; }
 #ipa365-guide .guide-actions svg { width: 17px; }
 #ipa365-guide :is(.guide-actions, .guide-links) a:hover { text-decoration: underline; }
 #ipa365-guide h3 { color: inherit; font-size: 16px; font-weight: 700; margin: 23px 0 6px; }
@@ -252,7 +263,7 @@ html[data-theme=dark] #ipa365-guide {
   #ipa365-guide nav small { display: none; }
   #ipa365-guide nav a { padding: 5px 8px; gap: 7px; font-size: 13px; }
   #ipa365-guide nav img { width: 28px; height: auto; }
-  #ipa365-guide .media-top { gap: 4px; }
+  #ipa365-guide .media-top { gap: 8px; }
   #ipa365-guide .format button { padding: 9px; }
   #ipa365-guide .guide-actions { gap: 10px; font-size: 13px; }
 }
@@ -269,10 +280,10 @@ html[data-theme=dark] #ipa365-guide {
   #ipa365-guide .guide-heading { gap: 7px; flex-wrap: wrap; }
   #ipa365-guide h1 { font-size: 18px; gap: 5px; }
   #ipa365-guide h1 img { width: 32px; height: 32px; }
-  #ipa365-guide :is(h1 span, .wide, .kicker, nav small, .watch-all small) { display: none; }
+  #ipa365-guide :is(h1 span, .wide, nav small, .watch-all small) { display: none; }
   #ipa365-guide .short { display: inline; }
-  #ipa365-guide .watch-all { font-size: 13px; padding: 8px 10px; border-radius: 11px; gap: 4px; }
-  #ipa365-guide .watch-all svg { width: 14px; }
+  #ipa365-guide .open-app { font-size: 13px; padding: 8px 10px; border-radius: 11px; gap: 4px; }
+  #ipa365-guide :is(.watch-all, .open-app) svg { width: 14px; }
   #ipa365-guide nav { gap: 5px; margin: 10px 0 13px; }
   #ipa365-guide nav a { justify-content: center; padding: 5px 0; min-height: 39px; gap: 5px; font-size: 12px; border-radius: 10px; }
   #ipa365-guide nav img { width: 19px; }
@@ -280,7 +291,10 @@ html[data-theme=dark] #ipa365-guide {
   #ipa365-guide .player-column { position: static; width: min(100%, max(214px, calc((100dvh - 392px) * .75))); margin: auto; }
   #ipa365-guide .guide-text { display: contents; }
   #ipa365-guide h2 { order: -3; font-size: clamp(18px, 5vw, 24px); letter-spacing: -.55px; text-align: center; margin: 2px 0 12px; }
-  #ipa365-guide .media-top { order: -2; margin: 0 3px 11px; }
+  #ipa365-guide .media-top { display: contents; }
+  #ipa365-guide .version-row { order: -4; justify-content: center; margin-bottom: 7px; }
+  #ipa365-guide .media-top .format { order: -2; align-self: center; margin-bottom: 11px; }
+  #ipa365-guide .guide-actions { margin: 12px auto 0; }
   #ipa365-guide .format button { padding: 8px 10px; }
   #ipa365-guide figure { border-radius: 16px; }
   #ipa365-guide .tools { gap: 0; padding: 0 5px; min-height: 42px; }
@@ -290,12 +304,15 @@ html[data-theme=dark] #ipa365-guide {
   #ipa365-guide .steps a[data-time] { padding: 13px 2px; }
   #ipa365-guide .play-cover { width: 48px; height: 48px; }
   #ipa365-guide .guide-links { margin-top: 20px; gap: 12px 18px; }
+  /* Leave room for the language row above the player and the fixed site footer. */
+  #ipa365-guide .player-column { max-width: max(188px, calc((100dvh - 463px) * .75)); }
 }
 @media (max-width: 470px) {
   #ipa365-guide .guide-heading h1 { flex-basis: 100%; }
   #ipa365-guide .guide-language { margin-left: 0; }
-  /* Leave room for the language row above the player and the fixed site footer. */
-  #ipa365-guide .player-column { max-width: max(188px, calc((100dvh - 427px) * .75)); }
+}
+@media (min-width: 760px) and (max-width: 1090px) {
+  #ipa365-guide .watch-all small { display: none; }
 }
 @media (max-width: 365px), (max-width: 759px) and (max-height: 750px) {
   #ipa365-guide h1 { font-size: 16px; }
@@ -304,7 +321,7 @@ html[data-theme=dark] #ipa365-guide {
   #ipa365-guide nav { gap: 4px; margin: 7px 0 9px; }
   #ipa365-guide .player-column { width: min(100%, max(212px, calc((100dvh - 359px) * .75))); }
   #ipa365-guide h2 { margin-bottom: 8px; }
-  #ipa365-guide .media-top { margin-bottom: 7px; }
+  #ipa365-guide .media-top .format { margin-bottom: 7px; }
   #ipa365-guide .guide-actions { font-size: 12px; }
 }
 @media (max-width: 365px) {
@@ -312,13 +329,13 @@ html[data-theme=dark] #ipa365-guide {
   #ipa365-guide[lang="zh-Hans"] .guide-actions svg { display: none; }
   #ipa365-guide[lang="zh-Hans"] .media-top button { padding-inline: 7px; }
 }
-@media (max-width: 470px) and (max-height: 750px) {
-  #ipa365-guide .player-column { max-width: max(188px, calc((100dvh - 395px) * .75)); }
+@media (max-width: 759px) and (max-height: 750px) {
+  #ipa365-guide .player-column { max-width: max(188px, calc((100dvh - 431px) * .75)); }
 }
 
 @media (max-width: 759px) and (max-height: 700px) {
   body > .container:has(> #ipa365-guide) { margin-top: .3rem !important; }
-  #ipa365-guide .media-top { margin-bottom: 4px; }
+  #ipa365-guide .media-top .format { margin-bottom: 4px; }
   #ipa365-guide .tools button { width: 28px; }
   #ipa365-guide .tools input { margin: 0 2px; }
 }
